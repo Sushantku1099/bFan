@@ -1,0 +1,11 @@
+pluginManagement { includeBuild("../node_modules/@react-native/gradle-plugin") }
+plugins { id("com.facebook.react.settings") }
+extensions.configure(com.facebook.react.ReactSettingsExtension){ ex -> ex.autolinkLibrariesFromCommand() }
+
+// NOTE: bFan MVP uses the DIRECT BroadLink LAN protocol (UDP + AES-128-CBC) and
+// does NOT depend on the BroadLink App SDK / JitPack / any licence. There are no
+// external AARs to resolve -- see BroadLinkLocalProtocolManager.kt.
+
+rootProject.name = 'bfan'
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')
